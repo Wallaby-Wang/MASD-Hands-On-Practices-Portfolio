@@ -1,0 +1,27 @@
+# Flutter and Dart build output
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/build/
+**/coverage/
+
+# Android and IDE machine state
+**/.gradle/
+**/android/.gradle/
+**/android/local.properties
+**/.idea/
+**/*.iml
+
+# Generated and temporary report assets
+docx_render/
+report_images/
+review_previews/
+tools/__pycache__/
+**/__pycache__/
+~$*.docx
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini

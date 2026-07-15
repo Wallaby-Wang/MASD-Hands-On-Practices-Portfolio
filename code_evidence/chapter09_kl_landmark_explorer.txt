@@ -1,0 +1,8 @@
+  Widget _buildMap() {
+    return FlutterMap(
+      mapController: _mapController,
+      options: const MapOptions(
+        initialCenter: _klCenter,
+        initialZoom: 14,
+        minZoom: 4,
+        maxZoom: 19,

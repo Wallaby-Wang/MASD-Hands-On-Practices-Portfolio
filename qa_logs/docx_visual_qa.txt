@@ -1,0 +1,24 @@
+DOCX QA status for the academic-style portfolio rebuild.
+
+Final document:
+MASD_HandsOn_Submission\MASD_HandsOn_Practices_Portfolio.docx
+
+Current rebuild:
+- Replaced the previous card-style report with an A4 academic layout.
+- Applied Times New Roman 12 pt body text with 1.5 line spacing.
+- Used numbered chapter headings and reference-style green tables.
+- Embedded the latest 12 precision-annotated emulator images directly.
+- Added lecture objectives, practice records, implementation traces, and concise learning reflections.
+- Preserved the Firebase chapter as source/setup evidence only.
+
+Completed structural checks:
+- Document structure: 122 paragraphs, 35 tables, and 12 inline images.
+- All 12 embedded image hashes match the latest files in annotated_screenshots/.
+- A4 page size and 0.75 inch left/right margins were verified.
+- Normal style is Times New Roman 12 pt with 1.5 line spacing.
+- The DOCX opens successfully through python-docx.
+
+Visual QA boundary:
+- Microsoft Word field update and PDF export were started for page-level review.
+- The Windows interaction was interrupted before the full render check completed.
+- Therefore this file records structural QA only and does not claim a completed page-by-page visual inspection.

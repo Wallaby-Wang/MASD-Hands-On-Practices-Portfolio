@@ -1,0 +1,77 @@
+Precision annotation QA
+Annotated screenshots: 12
+Panel style: 760px light-blue sidebar with balanced sentence-case evidence cards
+Typography: chapter 44px; title 80px; subtitle 46px; cards 58/48/42px; footer 40/36px
+Number badges: matched to right-side cards and checked against protected UI content
+
+PASS chapter02_widget_tree_counter_incremented.png: frames and number badges avoid protected content
+PASS chapter02_widget_tree_counter_incremented.png: annotation borders do not overlap
+PASS chapter02_widget_tree_counter_incremented.png 01: title 380px; evidence 2 line(s); mechanism 441px
+PASS chapter02_widget_tree_counter_incremented.png 02: title 315px; evidence 2 line(s); mechanism 443px
+PASS chapter02_widget_tree_counter_incremented.png 03: title 374px; evidence 2 line(s); mechanism 366px
+PASS chapter02_widget_tree_counter_incremented.png 04: title 286px; evidence 2 line(s); mechanism 429px
+PASS chapter02_widget_tree_counter_incremented.png: header, evidence cards and footer do not overlap
+PASS chapter03_part1_dice_roller_rolled.png: frames and number badges avoid protected content
+PASS chapter03_part1_dice_roller_rolled.png: annotation borders do not overlap
+PASS chapter03_part1_dice_roller_rolled.png 01: title 442px; evidence 2 line(s); mechanism 369px
+PASS chapter03_part1_dice_roller_rolled.png 02: title 287px; evidence 2 line(s); mechanism 374px
+PASS chapter03_part1_dice_roller_rolled.png 03: title 338px; evidence 2 line(s); mechanism 394px
+PASS chapter03_part1_dice_roller_rolled.png: header, evidence cards and footer do not overlap
+PASS chapter03_part2_restaurant_app_main.png: frames and number badges avoid protected content
+PASS chapter03_part2_restaurant_app_main.png: annotation borders do not overlap
+PASS chapter03_part2_restaurant_app_main.png 01: title 441px; evidence 2 line(s); mechanism 334px
+PASS chapter03_part2_restaurant_app_main.png 02: title 351px; evidence 1 line(s); mechanism 324px
+PASS chapter03_part2_restaurant_app_main.png 03: title 351px; evidence 1 line(s); mechanism 378px
+PASS chapter03_part2_restaurant_app_main.png 04: title 248px; evidence 2 line(s); mechanism 405px
+PASS chapter03_part2_restaurant_app_main.png: header, evidence cards and footer do not overlap
+PASS chapter04_contact_list_main.png: frames and number badges avoid protected content
+PASS chapter04_contact_list_main.png: annotation borders do not overlap
+PASS chapter04_contact_list_main.png 01: title 377px; evidence 2 line(s); mechanism 351px
+PASS chapter04_contact_list_main.png 02: title 503px; evidence 2 line(s); mechanism 320px
+PASS chapter04_contact_list_main.png: header, evidence cards and footer do not overlap
+PASS chapter04_contact_detail.png: frames and number badges avoid protected content
+PASS chapter04_contact_detail.png: annotation borders do not overlap
+PASS chapter04_contact_detail.png 01: title 319px; evidence 2 line(s); mechanism 303px
+PASS chapter04_contact_detail.png 02: title 364px; evidence 2 line(s); mechanism 420px
+PASS chapter04_contact_detail.png 03: title 435px; evidence 2 line(s); mechanism 217px
+PASS chapter04_contact_detail.png: header, evidence cards and footer do not overlap
+PASS chapter05_food_category_grid_main.png: frames and number badges avoid protected content
+PASS chapter05_food_category_grid_main.png: annotation borders do not overlap
+PASS chapter05_food_category_grid_main.png 01: title 280px; evidence 2 line(s); mechanism 351px
+PASS chapter05_food_category_grid_main.png 02: title 463px; evidence 2 line(s); mechanism 331px
+PASS chapter05_food_category_grid_main.png: header, evidence cards and footer do not overlap
+PASS chapter05_food_category_detail.png: frames and number badges avoid protected content
+PASS chapter05_food_category_detail.png: annotation borders do not overlap
+PASS chapter05_food_category_detail.png 01: title 400px; evidence 2 line(s); mechanism 303px
+PASS chapter05_food_category_detail.png 02: title 325px; evidence 2 line(s); mechanism 240px
+PASS chapter05_food_category_detail.png 03: title 342px; evidence 2 line(s); mechanism 376px
+PASS chapter05_food_category_detail.png: header, evidence cards and footer do not overlap
+PASS chapter06_bmi_calculator_result.png: frames and number badges avoid protected content
+PASS chapter06_bmi_calculator_result.png: annotation borders do not overlap
+PASS chapter06_bmi_calculator_result.png 01: title 338px; evidence 2 line(s); mechanism 426px
+PASS chapter06_bmi_calculator_result.png 02: title 445px; evidence 2 line(s); mechanism 404px
+PASS chapter06_bmi_calculator_result.png 03: title 364px; evidence 2 line(s); mechanism 387px
+PASS chapter06_bmi_calculator_result.png: header, evidence cards and footer do not overlap
+PASS chapter07_sqlite_created.png: frames and number badges avoid protected content
+PASS chapter07_sqlite_created.png: annotation borders do not overlap
+PASS chapter07_sqlite_created.png 01: title 309px; evidence 2 line(s); mechanism 236px
+PASS chapter07_sqlite_created.png 02: title 445px; evidence 2 line(s); mechanism 429px
+PASS chapter07_sqlite_created.png: header, evidence cards and footer do not overlap
+PASS chapter07_sqlite_modal.png: frames and number badges avoid protected content
+PASS chapter07_sqlite_modal.png: annotation borders do not overlap
+PASS chapter07_sqlite_modal.png 01: title 345px; evidence 2 line(s); mechanism 490px
+PASS chapter07_sqlite_modal.png 02: title 296px; evidence 2 line(s); mechanism 410px
+PASS chapter07_sqlite_modal.png 03: title 367px; evidence 2 line(s); mechanism 331px
+PASS chapter07_sqlite_modal.png: header, evidence cards and footer do not overlap
+PASS chapter09_map_marker_snackbar.png: frames and number badges avoid protected content
+PASS chapter09_map_marker_snackbar.png: annotation borders do not overlap
+PASS chapter09_map_marker_snackbar.png 01: title 267px; evidence 2 line(s); mechanism 184px
+PASS chapter09_map_marker_snackbar.png 02: title 318px; evidence 2 line(s); mechanism 250px
+PASS chapter09_map_marker_snackbar.png 03: title 435px; evidence 2 line(s); mechanism 285px
+PASS chapter09_map_marker_snackbar.png: header, evidence cards and footer do not overlap
+PASS chapter09_map_recentered.png: frames and number badges avoid protected content
+PASS chapter09_map_recentered.png: annotation borders do not overlap
+PASS chapter09_map_recentered.png 01: title 429px; evidence 2 line(s); mechanism 432px
+PASS chapter09_map_recentered.png 02: title 377px; evidence 2 line(s); mechanism 250px
+PASS chapter09_map_recentered.png 03: title 428px; evidence 2 line(s); mechanism 429px
+PASS chapter09_map_recentered.png: header, evidence cards and footer do not overlap

@@ -1,0 +1,8 @@
+  Widget _categorySection(List<CategoryModel> categories) {
+    return SizedBox(
+      height: 120,
+      child: ListView.separated(
+        padding: const EdgeInsets.only(left: 20, right: 20),
+        itemCount: categories.length,
+        scrollDirection: Axis.horizontal,
+        separatorBuilder: (context, index) => const SizedBox(width: 18),

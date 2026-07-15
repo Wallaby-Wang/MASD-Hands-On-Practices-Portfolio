@@ -1,0 +1,8 @@
+  Future<void> addNote() async {
+    if (titleController.text.trim().isEmpty && contentController.text.trim().isEmpty) return;
+    await FirebaseFirestore.instance.collection('notes').add({
+      'title': titleController.text.trim(),
+      'content': contentController.text.trim(),
+      'timestamp': FieldValue.serverTimestamp(),
+    });
+    titleController.clear();

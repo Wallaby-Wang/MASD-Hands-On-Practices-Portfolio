@@ -1,0 +1,5 @@
+  void _incrementCounter() {
+    setState(() {
+      _counter++;
+    });
+  }

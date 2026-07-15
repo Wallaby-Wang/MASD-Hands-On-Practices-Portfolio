@@ -1,0 +1,5 @@
+  static Future<int> createItem(String title, String description) async {
+    final db = await DatabaseService.db();
+    final data = {'title': title, 'description': description};
+    return db.insert('items', data, conflictAlgorithm: ConflictAlgorithm.replace);
+  }

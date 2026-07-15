@@ -1,0 +1,8 @@
+  void calculateBmi() {
+    final heightCm = double.tryParse(heightController.text) ?? 0;
+    final weightKg = double.tryParse(weightController.text) ?? 0;
+    setState(() {
+      if (heightCm <= 0 || weightKg <= 0) {
+        bmi = 0;
+        showBmi = false;
+        return;
